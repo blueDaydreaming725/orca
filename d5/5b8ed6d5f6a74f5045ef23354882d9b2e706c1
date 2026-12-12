@@ -1,0 +1,27 @@
+src/cli/specs/core.ts
+  s_d03227ca658117::t_78be4e75a835bc 119
+src/main/runtime/rpc/methods/workspaces/worktree-catalog-methods.ts
+  s_d03227ca658117::t_1e5645e25b249b 35,47-55,65
+src/main/runtime/rpc/methods/workspaces/worktree-ps-window.test.ts
+  s_d03227ca658117::t_7ab9138a5efe96 1-35
+src/main/runtime/workspaces/process-listing/workspace-process-listing.ts
+  s_d03227ca658117::t_e17aa615425da0 26,35-36,47,52,144,149-159
+src/shared/worktree/catalog/runtime-worktree-contracts.ts
+  s_d03227ca658117::t_0092a7fa0f4a34 27,245-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "d55b8ed6d5f6a74f5045ef23354882d9b2e706c1",
+  "prompts": {},
+  "sessions": {
+    "s_d03227ca658117": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a267c9-55a8-7c20-bc25-32ef3f27e03a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Blue Daydreaming <26271654+blueDaydreaming725@users.noreply.github.com>"
+    }
+  }
+}
