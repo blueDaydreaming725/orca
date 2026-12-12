@@ -1,0 +1,21 @@
+docs/site/content/docs/remote-servers.mdx
+  s_d03227ca658117::t_8995cc2ea498f2 334-346
+src/cli/specs/serve.ts
+  s_d03227ca658117::t_baddfa0597035b 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "4ff362d1d9fc35caea2bb152bb6a17a501866b3a",
+  "prompts": {},
+  "sessions": {
+    "s_d03227ca658117": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a267c9-55a8-7c20-bc25-32ef3f27e03a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Blue Daydreaming <26271654+blueDaydreaming725@users.noreply.github.com>"
+    }
+  }
+}
