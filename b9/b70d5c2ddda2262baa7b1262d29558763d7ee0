@@ -1,0 +1,21 @@
+src/main/preflight/agent-detection-default-wsl-hosted-cli.test.ts
+  s_9d9933890ce818::t_c2c1355fb86009 5-10,13-14,49-56,61-62,81-146
+src/main/preflight/default-wsl-hosted-cli-preflight.ts
+  s_9d9933890ce818::t_1faf6dfa8a2f0a 5,7-16,18,22-32,35-39,42-43,45-47,51,54-57,60-62,66-77,79-80,82-83,86-90,93,95,97,99-128,131-133,136-145,147,152-156,158,160-164,166,168-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "b9b70d5c2ddda2262baa7b1262d29558763d7ee0",
+  "prompts": {},
+  "sessions": {
+    "s_9d9933890ce818": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "23e05946-bd3c-49d1-8abf-0378a25654d7",
+        "model": "unknown"
+      },
+      "human_author": "Blue Daydreaming <26271654+blueDaydreaming725@users.noreply.github.com>"
+    }
+  }
+}
